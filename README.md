@@ -1,10 +1,10 @@
-# 🚀 FinSight AI — Equity Research & Investment Intelligence Platform
+#  FinSight AI — Equity Research & Investment Intelligence Platform
 
 > An industry-grade AI system that reads SEC filings, fetches live market data, and produces professional investment memos using LangChain, LangGraph, and multi-agent workflows.
 
 ---
 
-## 📌 What It Does
+##  What It Does
 
 Type a stock ticker and a question → get a professional **BUY/HOLD/SELL** investment memo in seconds.
 
@@ -15,12 +15,12 @@ FinSight reads SEC filings + live market data
          ↓
 AI analysts process everything
          ↓
-Professional investment memo ✅
+Professional investment memo 
 ```
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 User (Streamlit UI / API)
@@ -45,7 +45,7 @@ User (Streamlit UI / API)
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -64,7 +64,7 @@ User (Streamlit UI / API)
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 finsight-ai/
@@ -119,7 +119,7 @@ finsight-ai/
 
 ---
 
-## ⚙️ Prerequisites
+##  Prerequisites
 
 - Python 3.9+
 - Docker (for Ollama, PostgreSQL, Redis)
@@ -129,7 +129,7 @@ finsight-ai/
 
 ---
 
-## 🚀 Setup
+## Setup
 
 ### 1. Clone and install
 
@@ -208,7 +208,7 @@ ingest_ticker("NVDA", filing_types=("10-K",), count_per_type=1)
 
 ---
 
-## 🎯 Running the Project
+##  Running the Project
 
 ### Option 1 — Streamlit UI (easiest)
 
@@ -232,7 +232,7 @@ Open `http://localhost:8000/docs`
 
 ---
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -267,7 +267,7 @@ curl -X POST http://localhost:8000/api/v1/memo \
 
 ---
 
-## 📊 Data Sources
+##  Data Sources
 
 | Data | Source | Cost |
 |---|---|---|
@@ -279,7 +279,7 @@ curl -X POST http://localhost:8000/api/v1/memo \
 
 ---
 
-## 🧩 LangChain Concepts Used
+##  LangChain Concepts Used
 
 | Concept | Where used |
 |---|---|
@@ -301,7 +301,7 @@ curl -X POST http://localhost:8000/api/v1/memo \
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Ollama not connecting
 ```bash
@@ -328,10 +328,10 @@ Make sure index dimension matches your embedding model.
 
 ### Python 3.9 type errors
 ```python
-# ❌ Python 3.10+ only
+#  Python 3.10+ only
 x: float | None
 
-# ✅ Python 3.9 fix
+#  Python 3.9 fix
 from typing import Optional
 x: Optional[float] = None
 ```
@@ -344,7 +344,7 @@ No code, no explanation, no markdown.
 
 ---
 
-## 📈 Example Output
+##  Example Output
 
 ```json
 {
@@ -369,7 +369,7 @@ No code, no explanation, no markdown.
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [ ] Add Fundamental analyst (full SEC RAG)
 - [ ] Add Sentiment analyst (news search)
@@ -382,7 +382,7 @@ No code, no explanation, no markdown.
 
 ---
 
-## 📚 What You Learn Building This
+##  What You Learn Building This
 
 - LangChain LCEL composition
 - LangGraph multi-agent supervisor
@@ -395,7 +395,7 @@ No code, no explanation, no markdown.
 
 ---
 
-## 🙏 Built With
+##  Built With
 
 - [LangChain](https://langchain.com)
 - [LangGraph](https://langchain-ai.github.io/langgraph/)
